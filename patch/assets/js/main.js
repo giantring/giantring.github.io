@@ -313,8 +313,8 @@ const I18N = {
   "radio.title": "注意事項"
  },
  "en": {
-  "title": "Gyrozetter: Wings of Albaros — Fan Translation",
-  "start.title": "Hyper Speed Transforming Gyrozetter<br>Wings of Albaros",
+  "title": "Gyrozetter: Wings of Albaross — Fan Translation",
+  "start.title": "Hyper Speed Transforming Gyrozetter<br>Wings of Albaross",
   "start.sub": "A fan-made patch that lets you play the Japanese release in Korean or English.",
   "start.cta2": "Install",
   "course.title": "Story",
