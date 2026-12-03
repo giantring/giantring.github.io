@@ -14,9 +14,9 @@ const CONFIG = {
 
 /* 판 정보 (위에서부터 이 순서로 나온다). 새 버전을 올리면 ver·tag·file·size·sha 를 바꾼다 */
 const EDITIONS = [
-  { id: 'miles',  code: 'MILES',  lang: 'ko', ver: 'v6.1',
-    tag: 'miles-v6.1',   file: 'gyrozetter_kr_MILES_v6.1.zip',   size: '3.7 MB', cover: 100,
-    url: 'https://drive.google.com/file/d/1Cd4iWnps5fEovbI52f6HFKNZeVSv7cbA/view?usp=drivesdk',
+  { id: 'miles',  code: 'MILES',  lang: 'ko', ver: 'v6.5',
+    tag: 'miles-v6.5',   file: 'gyrozetter_kr_MILES_v6.5.zip',   size: '3.6 MB', cover: 100,
+    url: 'https://drive.google.com/file/d/1ZTRK53RiAo_6Qtxn_BLK0MbC6C-mTocl/view?usp=drivesdk',
     sha: '', img: 'assets/img/miles.jpg' },
   { id: 'tails',  code: 'TAILS',  lang: 'ko', ver: null, soon: true, img: 'assets/img/tails.jpg' },
   { id: 'prower', code: 'PROWER', lang: 'en', ver: 'v14.8',
