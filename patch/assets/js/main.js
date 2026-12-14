@@ -14,9 +14,9 @@ const CONFIG = {
 
 /* 판 정보 (위에서부터 이 순서로 나온다). 새 버전을 올리면 ver·tag·file·size·sha 를 바꾼다 */
 const EDITIONS = [
-  { id: 'miles',  code: 'MILES',  lang: 'ko', ver: 'v6.5',
-    tag: 'miles-v6.5',   file: 'gyrozetter_kr_MILES_v6.5.zip',   size: '3.6 MB', cover: 100,
-    url: 'https://drive.google.com/file/d/1ZTRK53RiAo_6Qtxn_BLK0MbC6C-mTocl/view?usp=drivesdk',
+  { id: 'miles',  code: 'MILES',  lang: 'ko', ver: 'v6.7',
+    tag: 'miles-v6.7',   file: 'gyrozetter_kr_MILES_v6.7.zip',   size: '3.6 MB', cover: 100,
+    url: 'https://drive.google.com/file/d/1rJtAgQKIwq820sVR5jYtUdSo9BDJeRUp/view?usp=drivesdk',
     sha: '', img: 'assets/img/miles.jpg' },
   { id: 'tails',  code: 'TAILS',  lang: 'ko', ver: null, soon: true, img: 'assets/img/tails.jpg' },
   { id: 'prower', code: 'PROWER', lang: 'en', ver: 'v14.8',
@@ -118,7 +118,7 @@ const I18N = {
    ],
    [
     "Mods 폴더 열기",
-    "에뮬레이터의 게임 목록에서 게임을 우클릭하고 <b>Open Mods Location</b>을 고릅니다. 모바일에서는 게임을 길게 누르세요."
+    "에뮬레이터의 게임 목록에서 게임을 우클릭하고 <b>Open Mods Folder</b>를 고릅니다. 모바일에서는 게임을 길게 누르세요."
    ],
    [
     "romfs 복사",
@@ -259,7 +259,7 @@ const I18N = {
    ],
    [
     "Modsフォルダを開く",
-    "ゲーム一覧でソフトを右クリックし、<b>Open Mods Location</b> を選びます。スマートフォンではソフトを長押ししてください。"
+    "ゲーム一覧でソフトを右クリックし、<b>Open Mods Folder</b> を選びます。スマートフォンではソフトを長押ししてください。"
    ],
    [
     "romfsをコピー",
@@ -400,7 +400,7 @@ const I18N = {
    ],
    [
     "Open the mods folder",
-    "Right-click the game in the emulator's list and choose <b>Open Mods Location</b>. On mobile, long-press the game instead."
+    "Right-click the game in the emulator's list and choose <b>Open Mods Folder</b>. On mobile, long-press the game instead."
    ],
    [
     "Copy romfs",
